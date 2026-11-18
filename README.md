@@ -1,13 +1,6 @@
-## Hi there 👋
+hi there. i'm the installation wizard
 
-- 🔭 I’m currently working on **college classes**
-- 🌱 I’m currently learning **C and Go**
-- 👯 I’m looking to collaborate on **anything!**
-- 🤔 I’m looking for help with **everything :(**
-- 💬 Ask me about **Plan 9**
-- 📫 How to reach me: **via [Session](https://getsession.org/): `052e19a19e9aebf201405fdfa845ddce33121aedb2b2759c5fb524cd6a40fef62b`**
-- 😄 Pronouns: **He/him**
-- ⚡ Fun fact: **Chinese takeout boxes were first invented to carry oysters**
+add me on session: `052e19a19e9aebf201405fdfa845ddce33121aedb2b2759c5fb524cd6a40fef62b`
 
 <!--[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kinggizzardandtheinstallationwizard)](https://github.com/anuraghazra/github-readme-stats)-->
 
