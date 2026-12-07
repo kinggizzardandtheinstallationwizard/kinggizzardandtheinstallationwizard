@@ -2,6 +2,8 @@ hi there. i'm the installation wizard
 
 add me on session: `052e19a19e9aebf201405fdfa845ddce33121aedb2b2759c5fb524cd6a40fef62b`
 
+or xmpp: `wiz@openim.nl`
+
 <!--[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kinggizzardandtheinstallationwizard)](https://github.com/anuraghazra/github-readme-stats)-->
 
 <!-- ###### My avatar is the "Go" gopher, drawn by [Renee French](https://reneefrench.blogspot.com/) - <a rel="nofollow" class="external free" href="https://golang.org/doc/gopher/README">http://golang.org/doc/gopher/README</a>, <a href="https://creativecommons.org/licenses/by/3.0" title="Creative Commons Attribution 3.0">CC BY 3.0</a> -->
